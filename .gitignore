@@ -1,0 +1,10 @@
+@"
+myenv/
+__pycache__/
+*.py[cod]
+
+# Local files to keep on machine without pushing
+main.py
+patients.json
+frontend/
+"@ | Out-File -FilePath .gitignore -Encoding utf8
